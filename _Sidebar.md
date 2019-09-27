@@ -12,8 +12,8 @@ Fragments
 
 &ensp;[Comunicação entre fragments](https://github.com/ninalofrese/androidcore/wiki/Comunicação-entre-fragments)
 
-&ensp;[Comunicação Activity \> Fragment](https://github.com/ninalofrese/androidcore/wiki/Comunicação-activity-para-fragment)
+&ensp;[Activity \> Fragment](https://github.com/ninalofrese/androidcore/wiki/Comunicação-activity-para-fragment)
 
-&ensp;[Comunicação Fragment \> Activity](https://github.com/ninalofrese/androidcore/wiki/Comunicação-fragment-para-activity)
+&ensp;[Fragment \> Activity](https://github.com/ninalofrese/androidcore/wiki/Comunicação-fragment-para-activity)
 
 [Parcelable \/ Serializable](https://github.com/ninalofrese/androidcore/wiki/Parcelable-e-Serializable)
