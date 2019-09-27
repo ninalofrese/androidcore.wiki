@@ -1,0 +1,19 @@
+[Componentes](https://github.com/ninalofrese/androidcore/wiki)
+
+Activity
+
+&ensp;[Introdução](https://github.com/ninalofrese/androidcore/wiki/Conceitos-de-comunicação-entre-activities)
+
+&ensp;[Comunicação entre activities](https://github.com/ninalofrese/androidcore/wiki/Comunicação-entre-activities)
+
+Fragments
+
+&ensp;[Introdução](https://github.com/ninalofrese/androidcore/wiki/Conceitos-de-Fragments)
+
+&ensp;[Comunicação entre fragments](https://github.com/ninalofrese/androidcore/wiki/Comunicação-entre-fragments)
+
+&ensp;[Comunicação Activity \> Fragment](https://github.com/ninalofrese/androidcore/wiki/Comunicação-activity-para-fragment)
+
+&ensp;[Comunicação Fragment \> Activity](https://github.com/ninalofrese/androidcore/wiki/Comunicação-fragment-para-activity)
+
+[Parcelable \/ Serializable](https://github.com/ninalofrese/androidcore/wiki/Parcelable-e-Serializable)
