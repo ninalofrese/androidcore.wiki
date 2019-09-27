@@ -38,7 +38,7 @@ transaction.commit();
 ***
 
 Comunicação:
-- Entre fragments
-- De activity para fragment
-- De fragment para activity
+- [Entre fragments](https://github.com/ninalofrese/androidcore/wiki/Comunicação-entre-fragments)
+- [De activity para fragment](https://github.com/ninalofrese/androidcore/wiki/Comunicação-activity-para-fragment)
+- [De fragment para activity](https://github.com/ninalofrese/androidcore/wiki/Comunicação-fragment-para-activity)
 
