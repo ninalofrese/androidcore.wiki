@@ -29,7 +29,7 @@ Responsável por gerenciar e adaptar as views. Ele é responsável em criar uma 
 - vai gerenciar LayoutManager
 
 **Adapter**
-- Extends a RecyclerView.Adapter<ContatoAdapter.viewHolder>, que pede para sobrescrever 3 métodos
+- Extends a RecyclerView.Adapter<ContatoAdapter.viewHolder> e criar a classe ViewHolder dentro do Adapter, só pelo "choro" do ViewHolder, que pede para sobrescrever 3 métodos
 - Atributo do tipo List
 - Construtor para a classe específico
 - Sobrescrever os métodos: 
