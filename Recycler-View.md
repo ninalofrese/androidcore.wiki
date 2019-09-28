@@ -1,0 +1,72 @@
+Faz a reciclagem de views (componentes), deixando só carregados o que o usuário vê na tela, e o resto ir carregando de acordo com a tela.
+
+## Adapter
+
+Responsável por gerenciar e adaptar as views. Ele é responsável em criar uma view para cada item do conjunto de dados. Vai verificar o tamanho da lista, inflar o layout, ele também determina a quantidade da lista. O adapter não é usado só no Recycler View.
+
+**Tipos de lista**
+- ListView (linhas)
+- GridView (colunas)
+
+### Recycler View
+
+- RecyclerView
+- LayoutManager
+- Adapter
+- ViewHolder
+- classe modelo
+
+## Relacionamento 
+
+### Layout
+
+- Recycler View sempre vai ser usado em uma activity
+- São dois layouts: uma para a lista inteira(main_activity), outra para cada item da lista(item_recyclerView)
+
+### Java
+
+**Main Activity**
+- vai gerenciar LayoutManager
+
+**Adapter**
+- Extends a RecyclerView.Adapter<ContatoAdapter.viewHolder>, que pede para sobrescrever 3 métodos
+- Atributo do tipo List
+- Construtor para a classe específico
+- Sobrescrever os métodos: 
+1. onCreateViewHolder(infla o layout do item)
+
+2. onBindViewHolder(cria uma instância da classe modelo, que recebe a posição do item da lista - é tipo um for para popular a lista)
+
+```
+onBindViewHolder(){
+Contato contato = lista.getItem(posicao);
+ViewHolder.onBind(contato);
+}
+```
+
+3. getItemCount(é o tamanho da lista)  
+
+**Contato (modelo)**
+- tem os atributos do modelo
+
+**ViewHolder**
+- Declarar os componentes da view
+- Extends RecyclerView.viewHolder
+- Sobrescrever o construtor
+- Faz o findViewbyId
+- Declara o método onBind(Modelo modelo) - ele que é chamado no onBindViewHolder, no Adapter
+
+```
+public void onBind(Contato contato){
+textViewNome.setText(contato.getNome());
+textView.setText(contato.getTelefone());
+}
+```
+
+**MainActivity**
+- Declarar o componente e a classe Adapter
+- Declarar a lista de contato
+- No onCreate, setar:
+1. Adapter no RecyclerView
+2. Seta a lista na classe Adapter, porque ela sempre tem um construtor específico, que recebe uma lista
+3. LayoutManager no RecyclerView (define como a lista vai ser, se vai ser grid, mosaico, etc.)
