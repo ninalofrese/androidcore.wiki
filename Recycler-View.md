@@ -25,6 +25,10 @@ Responsável por gerenciar e adaptar as views. Ele é responsável em criar uma 
 
 ### Java
 
+**Modelo (Contato, neste caso)**
+- tem os atributos do modelo, construtores, getters e setters
+
+
 **Adapter**
 - Extends a RecyclerView.Adapter<ContatoAdapter.viewHolder> e criar a classe ViewHolder dentro do Adapter, só pelo "choro" do ViewHolder, que pede para sobrescrever 3 métodos
 - Atributo do tipo List
@@ -47,9 +51,6 @@ ViewHolder.onBind(contato);
 ```
 
 3. getItemCount(é o tamanho da lista)  
-
-**Contato (modelo)**
-- tem os atributos do modelo
 
 **ViewHolder**
 - Declarar os componentes da view
