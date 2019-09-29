@@ -109,4 +109,4 @@ public void receberMensagem(String mensagem) {
 }
 ```
 
-### 
+Depois disso, prosseguir com a lógica da [comunicação entre os fragmentos](https://github.com/ninalofrese/androidcore/wiki/Comunicação-entre-fragments) que compõem o menu.
