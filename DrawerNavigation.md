@@ -20,7 +20,7 @@ Depois de fazer a limpeza dos arquivos gerados pela versão mais nova do Android
 
 1. Configurar inicialmente o comunicador, implementando a interface Comunicador e sobrescrever seu método (não precisa de lógica neste momento).
 
-2. O `ActionBarDrawerToggle` configura o ícone de menu que abre e fecha o Navigation Drawer. Ao instanciar ele, oferecemos um contexto pai (que é a própria activity ou a activity do fragmento), uma instância do DrawerLayout para vincular a ActionBar, uma instância da Toolbar para vincular o DrawerLayout a si mesmo e as strings de abertura e fechamento, para acessibilidade. Depois, é preciso setar para que o Drawer abra essa instância do toggle e, depois, sincronizar o estado (aberto/fechado) de acordo com essa toggle.
+2. O `ActionBarDrawerToggle` configura o ícone de menu que abre e fecha o Navigation Drawer. Ao instanciar ele no onCreate(), oferecemos um contexto pai (que é a própria activity ou a activity do fragmento), uma instância do DrawerLayout para vincular a ActionBar, uma instância da Toolbar para vincular o DrawerLayout a si mesmo e as strings de abertura e fechamento, para acessibilidade. Depois, é preciso setar para que o Drawer abra essa instância do toggle e, depois, sincronizar o estado (aberto/fechado) de acordo com essa toggle.
 
 ```
 ActionBarDrawerToggle toggle = new ActionBarDrawerToggle(
