@@ -38,7 +38,7 @@ Responsável por gerenciar e adaptar as views. Ele é responsável em criar uma 
 
 ```
 View view = LayoutInflater.from(parent.getContext()).inflate(R.layout.item_aluno, parent, false);
-        return new ViewHolder(view);
+return new ViewHolder(view);
 ```
 
 2. onBindViewHolder(cria uma instância da classe modelo, que recebe a posição do item da lista - é tipo um for para popular a lista)
