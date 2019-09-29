@@ -17,3 +17,5 @@ Fragments
 &ensp;[Fragment \> Activity](https://github.com/ninalofrese/androidcore/wiki/Comunicação-fragment-para-activity)
 
 [Parcelable \/ Serializable](https://github.com/ninalofrese/androidcore/wiki/Parcelable-e-Serializable)
+
+[Recycler View](https://github.com/ninalofrese/androidcore/wiki/Recycler-View)
