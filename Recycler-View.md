@@ -25,9 +25,6 @@ Responsável por gerenciar e adaptar as views. Ele é responsável em criar uma 
 
 ### Java
 
-**Main Activity**
-- vai gerenciar LayoutManager
-
 **Adapter**
 - Extends a RecyclerView.Adapter<ContatoAdapter.viewHolder> e criar a classe ViewHolder dentro do Adapter, só pelo "choro" do ViewHolder, que pede para sobrescrever 3 métodos
 - Atributo do tipo List
@@ -69,4 +66,4 @@ textView.setText(contato.getTelefone());
 - No onCreate, setar:
 1. Adapter no RecyclerView
 2. Seta a lista na classe Adapter, porque ela sempre tem um construtor específico, que recebe uma lista
-3. LayoutManager no RecyclerView (define como a lista vai ser, se vai ser grid, mosaico, etc.)
+3. LayoutManager no RecyclerView (define como a lista vai ser, se vai ser linha, grid, mosaico, etc.)
