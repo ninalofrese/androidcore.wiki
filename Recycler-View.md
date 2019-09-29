@@ -73,3 +73,11 @@ textView.setText(contato.getTelefone());
 1. Adapter no RecyclerView
 2. Seta a lista na classe Adapter, porque ela sempre tem um construtor específico, que recebe uma lista
 3. LayoutManager no RecyclerView (define como a lista vai ser, se vai ser linha, grid, mosaico, etc.)
+
+```
+recyclerView = findViewById(R.id.recycler_alunos);
+adapter = new AlunoAdapter(retornarLista());
+recyclerView.setAdapter(adapter);
+//muda para o layout que preferir LinearLayoutManager, GridLayoutManager, etc.
+recyclerView.setLayoutManager(new LinearLayoutManager(this));
+```
