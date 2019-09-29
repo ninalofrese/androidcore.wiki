@@ -23,7 +23,11 @@ Responsável por gerenciar e adaptar as views. Ele é responsável em criar uma 
 - Recycler View sempre vai ser usado em uma activity
 - São dois layouts: uma para a lista inteira(main_activity), outra para cada item da lista(item_recyclerView)
 
+![Layout RecyclerView](https://github.com/ninalofrese/androidcore/blob/master/ComponentsActivities/listaalunos/recyclerView1.jpg)
+
 ### Java
+
+![Layout RecyclerView](https://github.com/ninalofrese/androidcore/blob/master/ComponentsActivities/listaalunos/recyclerView2.jpg)
 
 **Modelo (Contato, neste caso)**
 - tem os atributos do modelo, construtores, getters e setters
