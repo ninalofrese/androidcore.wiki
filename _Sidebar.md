@@ -21,3 +21,5 @@ Fragments
 [Parcelable \/ Serializable](https://github.com/ninalofrese/androidcore/wiki/Parcelable-e-Serializable)
 
 [Recycler View](https://github.com/ninalofrese/androidcore/wiki/Recycler-View)
+
+[Links](https://github.com/ninalofrese/androidcore/wiki/Links)
