@@ -37,6 +37,8 @@ transaction.commit();
 
 ### Adicionar fragmentos ao BackStack (navegação)
 
+![Fragments BackStack](https://github.com/ninalofrese/androidcore/blob/master/Fragments/fragmentbackstack.png)
+
 O **BackStack** é uma pilha que armazena estados da tela quando se navega entre fragments. O BackStack permite que os fragmentos também seja navegáveis quando se usa os padrões de navegação, como, por exemplo, voltar para a tela anterior. Em casos em que a navegação é toda por fragments (como em bottom navigations), é interessante adicionar as instâncias dos fragmentos ao BackStack.
 
 ```
