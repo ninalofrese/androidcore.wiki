@@ -85,3 +85,7 @@ recyclerView.setAdapter(adapter);
 //muda para o layout que preferir LinearLayoutManager, GridLayoutManager, etc.
 recyclerView.setLayoutManager(new LinearLayoutManager(this));
 ```
+
+## Listener
+
+Quando se quer levar de um item da lista para uma nova activity, precisa adicionar um listener ao contexto.
