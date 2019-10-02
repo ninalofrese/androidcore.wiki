@@ -21,9 +21,9 @@ public void recebeMensagem(TipoDeDado tipodedado){
 }
 ```
 
-3. A comunicação será iniciada no Fragment1, e para isso ela precisará de um objeto que fará essa comunicação, mas ela não pode usar diretamente o objeto da Activity, porque dificultaria se ela fosse chamada por outra activity. Por isso, é preciso criar um atributo (dependência) do tipo da interface, que é mais genérico e flexível. `private Comunicador comunicador;` **[Fragment1]**
+3. A comunicação será iniciada no Fragment1, e para isso ela precisará de um objeto que fará essa comunicação, mas ela não pode usar diretamente o objeto da Activity, porque dificultaria se ela fosse chamada por outra activity. Por isso, é preciso criar um atributo (dependência) do tipo da interface, que é mais genérico e flexível. `private Comunicador comunicador;` **[Fragment1/ ORIGEM]**
 
-4. Para garantir que a activity implemente a interface quando o Fragment1 é anexado, sobrescreva o método onAttach(). Ele atribui à variável o contexto em que está sendo executado na activity, mudando o tipo de dado para o genérico da interface, o que só deve acontecer se ele tiver sido implementado pelo contexto (activity). **[Fragment1]**
+4. Para garantir que a activity implemente a interface quando o Fragment1 é anexado, sobrescreva o método onAttach(). Ele atribui à variável o contexto em que está sendo executado na activity, mudando o tipo de dado para o genérico da interface, o que só deve acontecer se ele tiver sido implementado pelo contexto (activity). **[Fragment1 / ORIGEM]**
 
 ```
 @Override //extendido pela classe Fragment
@@ -47,7 +47,7 @@ public void recebeMensagem(TipoDeDado tipodedado){
     }
 ```
 
-5. Agora a gente prepara o comunicador para enviar a mensagem do Fragment1 para a Activity, ao clicar no botão (ou botões), assim que a view for criada. **[Fragment1]**
+5. Agora a gente prepara o comunicador para enviar a mensagem do Fragment1 para a Activity, ao clicar no botão (ou botões), assim que a view for criada. **[Fragment1/ ORIGEM]**
 
 ```
 public View onCreateView(LayoutInflater inflater, final ViewGroup container,
@@ -121,7 +121,7 @@ replaceFragment(R.id.container1, segundoFragment);
 }
 ```
 
-8. O fragment2 só precisa receber os dados e mostrar. **[Fragment2]**
+8. O fragment2 só precisa receber os dados e mostrar. **[Fragment2/ DESTINO]**
 
 ```
 @Override
