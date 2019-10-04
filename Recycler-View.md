@@ -34,7 +34,7 @@ Responsável por gerenciar e adaptar as views. Ele é responsável em criar uma 
 
 
 **Adapter**
-- Extends a RecyclerView.Adapter<ContatoAdapter.viewHolder> e criar a classe ViewHolder dentro do Adapter, só pelo "choro" do ViewHolder, que pede para sobrescrever 3 métodos
+- Extends a RecyclerView.Adapter<ContatoAdapter.ViewHolder> e criar a classe ViewHolder dentro do Adapter, só pelo "choro" do ViewHolder, que pede para sobrescrever 3 métodos
 - Atributo do tipo List
 - Construtor para a classe específico
 - Sobrescrever os métodos: 
@@ -49,7 +49,7 @@ return new ViewHolder(view);
 
 ```
 onBindViewHolder(@NonNull ViewHolder holder, int position){
-Contato contato = lista.getItem(position);
+Contato contato = lista.get(position);
 holder.onBind(contato);
 }
 ```
@@ -58,7 +58,7 @@ holder.onBind(contato);
 
 **ViewHolder**
 - Declarar os componentes da view
-- Extends RecyclerView.viewHolder
+- Extends RecyclerView.ViewHolder
 - Sobrescrever o construtor
 - Faz o findViewbyId
 - Declara o método onBind(Modelo modelo) - ele que é chamado no onBindViewHolder, no Adapter
