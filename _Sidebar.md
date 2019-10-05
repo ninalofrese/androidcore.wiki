@@ -1,27 +1,28 @@
 [Componentes](https://github.com/ninalofrese/androidcore/wiki)
 
-&ensp;[DrawerNavigation](https://github.com/ninalofrese/androidcore/wiki/DrawerNavigation)
+&ensp;&ensp;[DrawerNavigation](https://github.com/ninalofrese/androidcore/wiki/DrawerNavigation)
+
+&ensp;&ensp;[Recycler View](https://github.com/ninalofrese/androidcore/wiki/Recycler-View)
+
+&ensp;&ensp;[TabLayout e ViewPager](https://github.com/ninalofrese/androidcore/wiki/TabLayout-e-ViewPager)
 
 Activity
 
-&ensp;[Introdução](https://github.com/ninalofrese/androidcore/wiki/Conceitos-de-comunicação-entre-activities)
+&ensp;&ensp;[Introdução](https://github.com/ninalofrese/androidcore/wiki/Conceitos-de-comunicação-entre-activities)
 
-&ensp;[Comunicação entre activities](https://github.com/ninalofrese/androidcore/wiki/Comunicação-entre-activities)
+&ensp;&ensp;[Comunicação entre activities](https://github.com/ninalofrese/androidcore/wiki/Comunicação-entre-activities)
 
 Fragments
 
-&ensp;[Introdução](https://github.com/ninalofrese/androidcore/wiki/Conceitos-de-Fragments)
+&ensp;&ensp;[Introdução](https://github.com/ninalofrese/androidcore/wiki/Conceitos-de-Fragments)
 
-&ensp;[Comunicação entre fragments](https://github.com/ninalofrese/androidcore/wiki/Comunicação-entre-fragments)
+&ensp;&ensp;[Comunicação entre fragments](https://github.com/ninalofrese/androidcore/wiki/Comunicação-entre-fragments)
 
-&ensp;[Activity \> Fragment](https://github.com/ninalofrese/androidcore/wiki/Comunicação-activity-para-fragment)
+&ensp;&ensp;[Activity \> Fragment](https://github.com/ninalofrese/androidcore/wiki/Comunicação-activity-para-fragment)
 
-&ensp;[Fragment \> Activity](https://github.com/ninalofrese/androidcore/wiki/Comunicação-fragment-para-activity)
+&ensp;&ensp;[Fragment \> Activity](https://github.com/ninalofrese/androidcore/wiki/Comunicação-fragment-para-activity)
 
 [Parcelable \/ Serializable](https://github.com/ninalofrese/androidcore/wiki/Parcelable-e-Serializable)
 
-[Recycler View](https://github.com/ninalofrese/androidcore/wiki/Recycler-View)
-
 [Links](https://github.com/ninalofrese/androidcore/wiki/Links)
 
-[TabLayout e ViewPager](https://github.com/ninalofrese/androidcore/wiki/TabLayout-e-ViewPager)
