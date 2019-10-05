@@ -89,3 +89,25 @@ recyclerView.setLayoutManager(new LinearLayoutManager(this));
 ## Listener
 
 Quando se quer levar de um item da lista para uma nova activity, precisa adicionar um listener ao contexto.
+
+![RecyclerView com Listener](https://github.com/ninalofrese/androidcore/blob/master/ComponentsActivities/revisaorecycler/recyclerListener.jpg)
+
+### Interface
+Só criar a interface e um método que ficará a cargo da ação de click
+
+### MainActivity (activity do elemento RecyclerView)
+
+- Implementa a interface e sobrescreve o método passando o objeto por uma intent, dentro de um bundle.
+
+### Adapter
+- Cria um atributo para o listener do tipo da Interface
+- Chama o método da interface dentro da ação do click do CardView
+
+```
+holder.itemView.setOnClickListener(new View.OnClickListener() {
+    @Override
+    public void onClick(View view) {
+        listener.onClick(produto);
+    }
+});
+```
