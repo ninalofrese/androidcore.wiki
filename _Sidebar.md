@@ -23,3 +23,5 @@ Fragments
 [Recycler View](https://github.com/ninalofrese/androidcore/wiki/Recycler-View)
 
 [Links](https://github.com/ninalofrese/androidcore/wiki/Links)
+
+[TabLayout e ViewPager](https://github.com/ninalofrese/androidcore/wiki/TabLayout-e-ViewPager)
