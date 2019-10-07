@@ -72,7 +72,7 @@ textView.setText(contato.getTelefone());
 
 **MainActivity**
 - Declarar o componente e a classe Adapter
-- Declarar a lista de contato
+- Declarar a lista do modelo, já inicializando (como ArrayList, no caso)
 - No onCreate, setar:
 1. Seta a lista na classe Adapter, porque ela sempre tem um construtor específico, que recebe uma lista. Neste caso a lista está em um método que retorna uma lista.
 2. Adapter no RecyclerView com o `recyclerView.setAdapter(adapter)`
