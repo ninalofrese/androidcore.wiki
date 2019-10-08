@@ -6,6 +6,8 @@
 
 &ensp;&ensp;[TabLayout e ViewPager](https://github.com/ninalofrese/androidcore/wiki/TabLayout-e-ViewPager)
 
+&ensp;&ensp;[DialogFragment](https://github.com/ninalofrese/androidcore/wiki/DialogFragment)
+
 Activity
 
 &ensp;&ensp;[Introdução](https://github.com/ninalofrese/androidcore/wiki/Conceitos-de-comunicação-entre-activities)
