@@ -199,3 +199,4 @@ Links úteis:
 - https://medium.com/@android2ee/dialogfragment-coding-rules-93837b9c918
 - https://medium.com/@nglauber/adeus-alertdialog-bem-vindo-dialogfragment-dfaa887b575d
 - [Listas com RecyclerView - Adicionar, editar ou remover itens da lista](https://medium.com/android-dev-br/listas-com-recyclerview-d3f41e0d653c)
+- https://guides.codepath.com/android/using-dialogfragment#build-dialog
