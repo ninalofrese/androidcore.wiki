@@ -42,3 +42,5 @@ public static String maskCardNumber(String cardNumber, String mask) {
 //CHAMADA
 maskCardNumber("1234567890123456", "#### **** **** ####")
 ```
+
+- [Formatar o campo conforme o usuário digita](https://stackoverflow.com/questions/11790102/format-credit-card-in-edit-text-in-android)
