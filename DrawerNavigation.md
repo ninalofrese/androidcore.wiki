@@ -110,23 +110,3 @@ public void receberMensagem(String mensagem) {
 ```
 
 Depois disso, prosseguir com a lógica da [comunicação entre os fragmentos](https://github.com/ninalofrese/androidcore/wiki/Comunicação-entre-fragments) que compõem o menu.
-
-## Code Snippets
-
-### Adicionar o botão de voltar em uma tela
-
-```
-//Adicionar no onCreate()
-
-//Insere o botão no ActionBar
-if (getSupportActionBar() != null) {
-    getSupportActionBar().setDisplayHomeAsUpEnabled(true);
-}
-
-//fora do onCreate(), sobrescrever o método onSupportNavigateUp() para colocar a ação no botão
-@Override
-public boolean onSupportNavigateUp() {
-    finish();
-    return true;
-}
-```
