@@ -47,7 +47,7 @@ Por conta dessa inflexibilidade, criou-se o DialogFragment, que se comporta basi
 
 > Se você for utilizar o método `onCreateDialog()` ao invés do método `onCreateView()` para criar a sua caixa de diálogo, você não deve utilizar o método `setStyle()` da DialogFragment, e deve também comentar o `onCreateView()`, já que este tem preferência quando o DialogFragment invoca.
 
-3. Crie uma nova instância do seu Fragment como static e passe o parâmetro que você vai "salvar". Você terá que criar uma nova chave para adicionar ao Parcelable. _(Note que aqui eu já tenho o meu modelo CreditCard com Parcelable implementado)_
+3. Crie uma nova instância do seu [Fragment](https://github.com/ninalofrese/RecipesDH/blob/extras/app/src/main/java/com/example/recipes/views/DialogFragment.java) como static e passe o parâmetro que você vai "salvar". Você terá que criar uma nova chave para adicionar ao Parcelable. _(Note que aqui eu já tenho o meu modelo CreditCard com Parcelable implementado)_
 
 ```
 public static ModalFragment newInstance(
