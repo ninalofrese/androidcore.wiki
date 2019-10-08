@@ -54,6 +54,35 @@ getSupportFragmentManager().popBackStack();
 
 [Veja uma explicação detalhada do BackStack.](https://pt.stackoverflow.com/questions/17152/o-que-faz-popbackstack)
 
+### Preservar o estado do Fragment entre destruições e recriações do ciclo de vida
+
+Existem situações em que se quer preservar os dados de um fragment, como por exemplo no uso de [**TabLayout**](https://github.com/ninalofrese/androidcore/wiki/TabLayout-e-ViewPager) e [**DialogFragment**](https://github.com/ninalofrese/androidcore/wiki/DialogFragment). Só que, os Fragments são chamados pelo construtor padrão (vazio), não por construtores específicos. Para resolver isso, é preciso criar um método que inicializará um novo fragmento com argumentos. O método guarda eles em um `Bundle` e passa o `Bundle` para o fragmento via `setArguments(Bundle)`. Desta forma, os dados do Fragment são armazenados pelo próprio sistema Android.
+
+```
+//NOVA INSTÂNCIA DA DialogFragment
+public static DialogFragment newInstance(
+            CreditCard cartao) {
+
+    Bundle bundle = new Bundle();
+    bundle.putParcelable(CARTAO_NOVO, cartao);
+
+    DialogFragment dialog = new DialogFragment();
+    dialog.setArguments(bundle);
+    return dialog;
+}
+
+//CHAMADA
+DialogFragment fragmento = DialogFragment.newInstance(argumento1, argumento2);
+```
+
+Assim, quando precisar criar um fragmento com argumentos, já tem o método pronto para ser usado e sem precisar de um objeto (por ser static). Quando precisar criar um fragmento vazio, o construtor da classe funciona, como de praxe.
+
+```
+DialogFragment fragmento = new DialogFragment();
+```
+
+Mais sobre isso: https://pt.stackoverflow.com/a/40815/164466
+
 ***
 
 Comunicação:
