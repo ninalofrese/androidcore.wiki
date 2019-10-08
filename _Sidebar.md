@@ -28,3 +28,4 @@ Fragments
 
 [Links](https://github.com/ninalofrese/androidcore/wiki/Links)
 
+[Code Snippets](https://github.com/ninalofrese/androidcore/wiki/Code-Snippets)
