@@ -111,3 +111,7 @@ holder.itemView.setOnClickListener(new View.OnClickListener() {
     }
 });
 ```
+
+***
+
+[Link útil de recycler que mostra como adicionar, alterar e remover itens](https://medium.com/android-dev-br/listas-com-recyclerview-d3f41e0d653c)
