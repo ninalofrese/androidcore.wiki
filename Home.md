@@ -82,3 +82,12 @@ android:windowSoftInputMode="adjustResize"
 https://android.jlelse.eu/coordinatorlayout-basic-8040c74cf426
 
 https://medium.com/android-dev-br/design-support-library-c2c7aebd8cb
+
+## Material Design
+
+Ces Michelin - https://twitter.com/cesmichelin
+
+https://material.io/
+http://brandcolors.net/
+
+- Menu hambuguer fica em uma área onde o dedo é mais difícil de alcançar. Por isso, as informações menos relevantes ficam dentro dela. Por isso, o menu embaixo é mais fácil de acessar.
