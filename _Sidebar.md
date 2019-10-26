@@ -8,6 +8,8 @@
 
 &ensp;&ensp;[DialogFragment](https://github.com/ninalofrese/androidcore/wiki/DialogFragment)
 
+&ensp;&ensp;[Vídeo do YouTube](https://github.com/ninalofrese/androidcore/wiki/Video-do-YouTube)
+
 Activity
 
 &ensp;&ensp;[Introdução](https://github.com/ninalofrese/androidcore/wiki/Conceitos-de-comunicação-entre-activities)
