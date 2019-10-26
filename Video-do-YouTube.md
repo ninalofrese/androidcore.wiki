@@ -135,6 +135,36 @@ public void onPictureInPictureModeChanged(boolean isInPictureInPictureMode, Conf
 }
 ```
 
+Depois disso, só fazer as chamadas no `onCreate`.
+
+```
+@Override
+protected void onCreate(Bundle savedInstanceState) {
+    super.onCreate(savedInstanceState);
+    //remove barra de título, por conta do dialog
+    supportRequestWindowFeature(Window.FEATURE_NO_TITLE);
+    setContentView(R.layout.activity_video);
+
+    //evita que a activity seja destruída se for clicado fora
+    //é algo útil para a Dialog no geral, mas não nesse caso
+    //this.setFinishOnTouchOutside(false);
+    
+    //pega os dados que vieram do RecyclerView e coloca em um videoId
+    if (getIntent() != null && getIntent().getExtras() != null) {
+        Musica musica = getIntent().getParcelableExtra(MUSICA_KEY);
+
+        if(musica != null){
+            videoId = musica.getVideoId();
+        }
+    }
+
+    //inicializa o player
+    initYouTubePlayerView();
+}
+```
+
+***
+
 - [Tutorial introdutório ao Android YouTube Player](https://medium.com/@soffritti.pierfrancesco/how-to-play-youtube-videos-in-your-android-app-c40427215230)
 - [Documentação/ Github do Android Youtube Player](https://github.com/PierfrancescoSoffritti/android-youtube-player)
 - [Um pouco sobre como manipular o PiP aqui](https://medium.com/androiddevelopers/making-magic-moments-with-picture-in-picture-e02964bf75ae)
