@@ -11,3 +11,5 @@
 [CircleImageView](https://github.com/hdodenhof/CircleImageView)
 
 [Java](https://github.com/ninalofrese/javadh)
+
+[Context](https://pt.stackoverflow.com/questions/38853/o-que-é-um-context-no-android)
