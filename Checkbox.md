@@ -1,0 +1,1 @@
+https://android--examples.blogspot.com/2015/04/checkbox-in-android.html
