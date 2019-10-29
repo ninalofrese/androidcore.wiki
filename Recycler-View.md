@@ -116,3 +116,4 @@ holder.itemView.setOnClickListener(new View.OnClickListener() {
 
 - [Link útil de recycler que mostra como adicionar, alterar e remover itens](https://medium.com/android-dev-br/listas-com-recyclerview-d3f41e0d653c)
 - [Outro método de implementar o adapter](https://hackernoon.com/android-recyclerview-onitemclicklistener-getadapterposition-a-better-way-3c789baab4db)
+- [Adicionando dividers, horizontal scrolling, swipe delete, etc, em Recycler View](https://www.androidhive.info/2016/01/android-working-with-recycler-view/)
