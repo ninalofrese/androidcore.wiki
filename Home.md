@@ -83,6 +83,10 @@ https://android.jlelse.eu/coordinatorlayout-basic-8040c74cf426
 
 https://medium.com/android-dev-br/design-support-library-c2c7aebd8cb
 
+#### Visibilidade
+
+É possível manipular a visibilidade das views nas telas para que apareçam/ desapareçam conforme desejado. É importante lembrar que `setVisibility(View.GONE)` "esconde" também o espaço que a view ocupa na tela, enquanto `setVisibility(View.INVISIBLE)` reserva o espaço que a view ocuparia. 
+
 ## Material Design
 
 Ces Michelin - https://twitter.com/cesmichelin
