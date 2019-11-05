@@ -10,6 +10,8 @@
 
 &ensp;&ensp;[Vídeo do YouTube](https://github.com/ninalofrese/androidcore/wiki/Video-do-YouTube)
 
+&ensp;&ensp;[Expand / Collapse em fragment](https://github.com/ninalofrese/androidcore/wiki/Expand--collapse-em-fragment)
+
 Activity
 
 &ensp;&ensp;[Introdução](https://github.com/ninalofrese/androidcore/wiki/Conceitos-de-comunicação-entre-activities)
