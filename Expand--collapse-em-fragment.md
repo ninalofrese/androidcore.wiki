@@ -1,6 +1,6 @@
 ## Situação
 
-Em uma tela com muito conteúdo, é possível esconder uma parte dele para mostrar quando clicar em uma imagem ou uma região. Neste caso, criei um botão toggle que, ao ser clicado, mostra um fragment com o conteúdo "escondido".
+Em uma tela com muito conteúdo, é possível esconder uma parte dele para mostrar quando clicar em uma imagem ou uma região. Neste caso, criei um botão toggle que, ao ser clicado, mostra um fragment com o conteúdo "escondido". Usei em no projeto de teste [Show Details](https://github.com/ninalofrese/ShowDetails)
 
 ![Tela de coordinator](https://github.com/ninalofrese/ShowDetails/blob/master/tela-coordinator.png)
 
