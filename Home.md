@@ -8,7 +8,7 @@
 - **Toast:** Mensagem que pode ser curta ou lenta, o posicionamento pode ser diferente do padrão (área inferior da tela)
 - **SnackBar:** Mensagem que aparece em uma barra, pode ser curta ou lenta, o posicionamento não pode ser alterado. Interage melhor com [CoordinatorLayout](https://medium.com/@rusinikita/simple-view-dodging-with-coordinatorlayout-f13cc32e0de6).
 
-```
+```java
 Toast.makeText(getApplicationContext(), "Não há dados!", Toast.LENGTH_SHORT).show();
 
 Snackbar.make(viewCampos, "Mensagem", Snackbar.LENGTH_LONG).show();
@@ -23,7 +23,7 @@ toast.show();
 
 É bem comum colocar timer na tela de splash.
 
-```
+```java
 private ImageView imgSplash;
     private Timer timer = new Timer();
 
@@ -68,13 +68,14 @@ Permite que a tela seja "rolável". Encapsula todo o layout, incluindo o viewgro
 
 Precisa ser adicionado em dois lugares, no `<activity>` dentro do arquivo manifest.xml, e no ViewGroup do layout.
 
-```
+```xml
 //viewgroup (Constraint, Linear)
 android:fitsSystemWindows="true"
 
 //<activity> no manifest.xml
 android:windowSoftInputMode="adjustResize"
 ```
+
 #### CoordinatorLayout
 
 É um layout que permite controlar melhor os filhos, tanto nos cliques como nas animações. As views podem ter `layout_anchor` e `layout_anchorGravity`, que podem ser utilizados para colocar alguma view flutuando relativamente à outra.
